@@ -397,3 +397,4 @@
 {"timestamp": "2026-12-06T07:56:42.793698+00:00", "problem": true, "problem_count": 1, "checked": 31, "consecutive_problem_checks": 1, "services": ["DOTA 2"], "restrictions_403": 1}
 {"timestamp": "2026-12-06T08:51:42.469081+00:00", "problem": false, "problem_count": 0, "checked": 31, "consecutive_problem_checks": 0, "services": [], "restrictions_403": 1}
 {"timestamp": "2026-12-06T09:40:37.319052+00:00", "problem": true, "problem_count": 1, "checked": 31, "consecutive_problem_checks": 1, "services": ["DOTA 2"], "restrictions_403": 1}
+{"timestamp": "2026-12-06T10:37:09.660754+00:00", "problem": true, "problem_count": 1, "checked": 31, "consecutive_problem_checks": 2, "services": ["STEAM"], "restrictions_403": 1}
